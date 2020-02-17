@@ -1,7 +1,6 @@
 ### URLRequest
-
+[Source](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/URLRequest.swift)
 ***
-
 
 Get method, url, and header info from `URLRequest` with `print(req.info)`.
 
