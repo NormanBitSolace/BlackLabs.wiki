@@ -1,4 +1,7 @@
 # Bundle
+[Source](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/Bundle.swift)
+
+***
 
 Provides easy access to strings in Info.plist.
 
