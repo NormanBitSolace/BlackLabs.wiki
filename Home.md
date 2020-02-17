@@ -32,7 +32,7 @@ Foundation, UIKit, and original type helpers and extensions.
 * [UIView](https://github.com/NormanBitSolace/BlackLabs/wiki/UIView) - convenience helpers and extensions for `UIView`.
 * [UIViewController](https://github.com/NormanBitSolace/BlackLabs/wiki/UIViewController) - convenience helpers and extensions for `UIViewController `.
 * [UndoHistory](https://github.com/NormanBitSolace/BlackLabs/wiki/UndoHistory)
-* [URL](https://github.com/NormanBitSolace/BlackLabs/wiki/URL)
+* [URL](https://github.com/NormanBitSolace/BlackLabs/wiki/URL) - `URL`s are extended to GET, POST, PUT, and DELETE. Helpers for getting `Codable`, `UIImage`, and `Data` in serial or parallel.
 * [URLRequest & URLResponse](https://github.com/NormanBitSolace/BlackLabs/wiki/URLRequest-&-URLResponse) - Get method, url, status code, and header info.
 * [URLSession](https://github.com/NormanBitSolace/BlackLabs/wiki/URLSession)
 * [UserDefaults](https://github.com/NormanBitSolace/BlackLabs/wiki/UserDefaults)
