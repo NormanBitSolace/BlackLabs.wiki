@@ -3,7 +3,7 @@
 ***
 
 
-Get method, url, and header infor from `URLRequest` with `print(req.info)`.
+Get method, url, and header info from `URLRequest` with `print(req.info)`.
 
 Get REST `URLRequest` with methods `createGet`, `createPost`, `createPut`, and `createDelete`.
 
