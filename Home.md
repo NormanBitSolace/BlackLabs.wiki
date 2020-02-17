@@ -24,7 +24,7 @@ Foundation, UIKit, and original type helpers and extensions.
 * [Queue](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/Queue.swift) - A generic queue struct (thanks Ray Wenderlich algorithms).
 * [RestHelper](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/RestHelper.swift) - a protocol and extensions to generalize REST CRUD. This protocol allows an app to use dependency injection of it's data services so testing can use different implementations.
 * [RestPath](https://github.com/NormanBitSolace/BlackLabs/wiki/RestPath) - utilities for creating REST URL paths.
-* [RestService](https://github.com/NormanBitSolace/BlackLabs/wiki/RestService)
+* [RestService](https://github.com/NormanBitSolace/BlackLabs/wiki/RestService) - A simple way to create a REST data service to handle failable CRUD operations (optionally in parallel).
 * [Result](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/Result.swift) - Extension to decode a `Result`s `Data` when successful with `let pet: Pet = result.decode()`.
 * [Stack](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/Stack.swift) - A generic stack struct (thanks Ray Wenderlich algorithms).
 * [String](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/String.swift) - `String` extensions e.g. `contains()`. Support for comma separated values.
