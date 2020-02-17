@@ -16,7 +16,7 @@ Foundation, UIKit, and original type helpers and extensions.
 * [Encodable](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/Encodable.swift) - convenience methods to encode a `Encodable` object and view it as a JSON string.
 * [File](https://github.com/NormanBitSolace/BlackLabs/wiki/File) - Utilities for handling iOS document and app support as well as general encoding, decoding, data, etc. helpers.
 * [Grid](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/Grid.swift) - a generic class to handle 2D Arrays.
-* [Holiday](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/Holiday.swift) - convenience helpers and extensions for determine non fixed Holidays (e.g. 3rd Monday of February) using `Date`.
+* [Holiday](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/Holiday.swift) - convenience helpers and extensions for determine non fixed Holidays (e.g. 3rd Monday of February) based on `Date` and `Calendar`.
 * [NetworkError](https://github.com/NormanBitSolace/BlackLabs/wiki/NetworkError)
 * [Notifications](https://github.com/NormanBitSolace/BlackLabs/wiki/Notifications)
 * [Number](https://github.com/NormanBitSolace/BlackLabs/wiki/Number)
