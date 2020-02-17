@@ -1,4 +1,5 @@
 # BlackLabsColor
+[Source](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/Color.swift)
 
 Convert UIColor to hex and from hex 3, 4, 6, and 8 characters in length with or without # prefix. Create UIColors from CSS color names.
 
