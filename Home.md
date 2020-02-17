@@ -23,9 +23,9 @@ Foundation, UIKit, and original type helpers and extensions.
 * [Object](https://github.com/NormanBitSolace/BlackLabs/wiki/Object)
 * [Queue](https://github.com/NormanBitSolace/BlackLabs/wiki/Queue)
 * [RestHelper](https://github.com/NormanBitSolace/BlackLabs/wiki/RestHelper)
-* [RestPath](https://github.com/NormanBitSolace/BlackLabs/wiki/RestPath)
+* [RestPath](https://github.com/NormanBitSolace/BlackLabs/wiki/RestPath) - utilities for creating REST URL paths e.g. http://localhost:3000/vets/0/pets.
 * [RestService](https://github.com/NormanBitSolace/BlackLabs/wiki/RestService)
-* [Result](https://github.com/NormanBitSolace/BlackLabs/wiki/Result)
+* [Result](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/Result.swift) - Decode a `Result`s `Data` when successful with `let pet: Pet = result.decode()`.
 * [Stack](https://github.com/NormanBitSolace/BlackLabs/wiki/Stack)
 * [String](https://github.com/NormanBitSolace/BlackLabs/wiki/String)
 * [UIDevice](https://github.com/NormanBitSolace/BlackLabs/wiki/UIDevice)
@@ -33,6 +33,6 @@ Foundation, UIKit, and original type helpers and extensions.
 * [UIViewController](https://github.com/NormanBitSolace/BlackLabs/wiki/UIViewController)
 * [UndoHistory](https://github.com/NormanBitSolace/BlackLabs/wiki/UndoHistory)
 * [URL](https://github.com/NormanBitSolace/BlackLabs/wiki/URL)
-* [URLRequest](https://github.com/NormanBitSolace/BlackLabs/wiki/URLRequest)
+* [URLRequest & URLResponse](https://github.com/NormanBitSolace/BlackLabs/wiki/URLRequest-&-URLResponse) - Get method, url, status code, and header info.
 * [URLSession](https://github.com/NormanBitSolace/BlackLabs/wiki/URLSession)
 * [UserDefaults](https://github.com/NormanBitSolace/BlackLabs/wiki/UserDefaults)
