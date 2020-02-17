@@ -17,15 +17,15 @@ Foundation, UIKit, and original type helpers and extensions.
 * [File](https://github.com/NormanBitSolace/BlackLabs/wiki/File) - Utilities for handling iOS document and app support as well as general encoding, decoding, data, etc. helpers.
 * [Grid](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/Grid.swift) - a generic class to handle 2D Arrays.
 * [Holiday](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/Holiday.swift) - convenience helpers and extensions for determine non fixed Holidays (e.g. 3rd Monday of February) based on `Date` and `Calendar`.
-* [NetworkError](https://github.com/NormanBitSolace/BlackLabs/wiki/NetworkError)
-* [Notifications](https://github.com/NormanBitSolace/BlackLabs/wiki/Notifications)
+* [NetworkError](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/NetworkError.swift) - `enum` of network errors. `Result`s require an `Error` though in practice I don't bubble up these errors to the UI so this class is little used.
+* [Notifications](https://github.com/NormanBitSolace/BlackLabs/wiki/Notifications) - prior to iOS 9 it was useful to use a token to ensure `NotificationCenter.removeObserver` was called, this class helps with that.
 * [Number](https://github.com/NormanBitSolace/BlackLabs/wiki/Number)
 * [Object](https://github.com/NormanBitSolace/BlackLabs/wiki/Object)
 * [Queue](https://github.com/NormanBitSolace/BlackLabs/wiki/Queue)
 * [RestHelper](https://github.com/NormanBitSolace/BlackLabs/wiki/RestHelper)
-* [RestPath](https://github.com/NormanBitSolace/BlackLabs/wiki/RestPath) - utilities for creating REST URL paths e.g. http://localhost:3000/vets/0/pets.
+* [RestPath](https://github.com/NormanBitSolace/BlackLabs/wiki/RestPath) - utilities for creating REST URL paths.
 * [RestService](https://github.com/NormanBitSolace/BlackLabs/wiki/RestService)
-* [Result](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/Result.swift) - Decode a `Result`s `Data` when successful with `let pet: Pet = result.decode()`.
+* [Result](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/Result.swift) - Extension to decode a `Result`s `Data` when successful with `let pet: Pet = result.decode()`.
 * [Stack](https://github.com/NormanBitSolace/BlackLabs/wiki/Stack)
 * [String](https://github.com/NormanBitSolace/BlackLabs/wiki/String)
 * [UIDevice](https://github.com/NormanBitSolace/BlackLabs/wiki/UIDevice)
