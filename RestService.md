@@ -99,3 +99,12 @@ service.delete(id: id) {
 ```
 
 2. All errors creating models are filtered out from return values. If an app needs to bubble errors up, RestHelper.swift can be modified to recieve `Result<Model, NetWorkError>` instead of `Model` - the underlying code uses `Result` so it just a matter of bubbling it up.
+
+## Unit Tests
+
+In terminal:
+1. cd $PROJECT/Tests/
+1. json-server --watch db.json
+1. Run unit tests in Xcode
+
+JSON Server is a node pakage, [info](https://itnext.io/using-json-server-to-create-a-restful-server-in-5-seconds-78b85ccf832b) on Node installation.
