@@ -1,11 +1,14 @@
-Welcome to the BlackLabs wiki!
+## Welcome to the BlackLabs wiki!
+Foundation, UIKit, and original type helpers and extensions.
 
-* [Bundle](https://github.com/NormanBitSolace/BlackLabs/wiki/Bundle) - convenience helpers to access local files and common plist entries like app name and version.
-* [CGContext](https://github.com/NormanBitSolace/BlackLabs/wiki/CGContext)
-* [CGGeometry](https://github.com/NormanBitSolace/BlackLabs/wiki/CGGeometry)
-* [CloudKit](https://github.com/NormanBitSolace/BlackLabs/wiki/CloudKit)
-* [Collection](https://github.com/NormanBitSolace/BlackLabs/wiki/Collection)
-* [Color](https://github.com/NormanBitSolace/BlackLabs/wiki/Color)
+***
+
+* [Bundle](https://github.com/NormanBitSolace/BlackLabs/wiki/Bundle) - convenience helpers and extensions to access local files and common plist entries like app name and version.
+* [CGContext](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/CGContext.swift) - convenience methods to draw lines and text in a CGContext.
+* [CGGeometry](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/CGGeometery.swift) - convenience helpers for CGSize and CGRect and arrays containing those types.
+* [CloudKit](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/CloudKit.swift) - convenience helpers and extensions for Apple's CloudKit API.
+* [Collection](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/Collection.swift)- convenience helpers and extensions for `Collection`.
+* [Color](https://github.com/NormanBitSolace/BlackLabs/wiki/Color) - Convert CSS color names and RGB hex values to UIColor. UIColor from hex 3, 4, 6, and 8 characters in length with or without # prefix. UIColor to hex. UIColor extension that creates immutable UIColor instances from hexadecimal and CSS color name strings (e.g. ff0, #f00, ff0000, ff0000ff, Pink, aZure, CLEAR, nil).
 * [CommonColors](https://github.com/NormanBitSolace/BlackLabs/wiki/CommonColors)
 * [Data](https://github.com/NormanBitSolace/BlackLabs/wiki/Data)
 * [Date](https://github.com/NormanBitSolace/BlackLabs/wiki/Date)
