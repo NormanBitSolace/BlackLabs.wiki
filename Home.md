@@ -31,8 +31,8 @@ Foundation, UIKit, and original type helpers and extensions.
 * [UIDevice](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/UIDevice.swift) - defines `Screensize` struct, `ScreenType` enum. Extends `UIDevice` with modelName, isPad, isPhone, isSimulator, screenType, size, and landscapeSize properties.
 * [UIView](https://github.com/NormanBitSolace/BlackLabs/wiki/UIView) - convenience helpers and extensions for `UIView`.
 * [UIViewController](https://github.com/NormanBitSolace/BlackLabs/wiki/UIViewController) - convenience helpers and extensions for `UIViewController `.
-* [UndoHistory](https://github.com/NormanBitSolace/BlackLabs/wiki/UndoHistory)
+* [UndoHistory](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/UndoHistory.swift) - a very simple way to implement undo in an app.
 * [URL](https://github.com/NormanBitSolace/BlackLabs/wiki/URL) - `URL`s are extended to GET, POST, PUT, and DELETE. Helpers for getting `Codable`, `UIImage`, and `Data` in serial or parallel.
 * [URLRequest & URLResponse](https://github.com/NormanBitSolace/BlackLabs/wiki/URLRequest-&-URLResponse) - Get method, url, status code, and header info.
-* [URLSession](https://github.com/NormanBitSolace/BlackLabs/wiki/URLSession)
-* [UserDefaults](https://github.com/NormanBitSolace/BlackLabs/wiki/UserDefaults)
+* [URLSession](https://github.com/NormanBitSolace/BlackLabs/wiki/URLSession) - allows logging of information about network requests and responses.
+* [UserDefaults](https://github.com/NormanBitSolace/BlackLabs/blob/master/Sources/BlackLabs/UserDefaults.swift) - utilities for using `UserDefaults` e.g. setting and getting `Codable` objects.
